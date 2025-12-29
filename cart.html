@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add to cart</title>
+    
+</head>
+<style>
+  /* Body */
+body {
+
+    padding: 40px 20px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form Box */
+form {
+    max-width: 500px;
+    margin: auto;
+    background: #f6d6d6;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Form Heading */
+form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Inputs & Textarea */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Focus Effect */
+input:focus,
+textarea:focus {
+    border-color: #007bff;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+/* Payment Method Section */
+.payment-method {
+    margin-top: 15px;
+}
+
+/* Online Payment Box */
+.card-box {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f3afaf;
+}
+
+/* Online Payment Heading */
+.card-box h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Card Options */
+.card-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Instructions Textarea */
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #080909;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #030303;
+}
+</style>
+  <body>
+    
+     <form>
+      <h1>Place your Order</h1>
+<label for="fname">Full Name:</label>
+<input type="text" placeholder="first name" id="fname" name="fname" required> <br> <hr>
+<label for="phone num">Phone Number:</label>
+<input type="text" placeholder="+92**********" id="phone num" name="phone num" required> <br> <hr>
+
+<label for="email">Email Address:</label>
+<input type="text" placeholder="your email" id="email" name="email" required> <br> <hr>
+<label for="lname">Address:</label> 
+<input type="text" placeholder="adress" id="lname" name="adress" required> <br> <hr>
+
+<label for="cnic">Nearby Place:</label>
+<input type="text" placeholder="nearby place" id="nearby place" name="nearby place" required> <br> <hr>
+
+<label>Payment Method</label>
+<input type="radio" name="Payment" value="cash">COD
+<input type="radio" name="Payment" value="card">Card/Online Payment <br><br>
+<div class="card-box">
+<h4>Online payment Method</h4>
+<label>
+<input type="radio" name="card-pay">
+[Easypaisa]
+</label><br>
+<input type="radio" name="card-pay">
+[Debit Card]
+</label><br>
+<input type="radio" name="card-pay">
+[Jazzcash]
+</label><br>
+</div>
+<label for="inst">Instructions:</label>
+<input type="text" placeholder="Any Special Instructions" id="inst" name="inst" optional> <br> <hr>
+<button type="Submit">Order</button> <hr>
+    </form>
+    
+  </body>
+</html>

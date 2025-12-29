@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Menu</title>
+
+<style>
+/* ===== BASIC RESET ===== */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(248, 206, 213);
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section{
+    background-image: url(backing.jpg);
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero-content p{
+    font-size: 20px;
+}
+
+/* ===== MENU SECTION ===== */
+.menu-section{
+    padding: 60px 40px;
+}
+
+.menu-section h2{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* ===== MENU GRID ===== */
+.menu-items{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===== MENU CARD ===== */
+.menu-item{
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.menu-item img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-item h4{
+    margin: 15px 0 5px;
+    font-size: 18px;
+}
+
+.menu-item p{
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+#contact {
+    max-width: 600px;
+    text-align: center;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px){
+    .menu-items{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px){
+    .menu-items{
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero-section">
+    <div class="hero-content">
+        <h1>OUR MENU</h1>
+        <p>Freshly brewed coffee & handcrafted delights</p>
+    </div>
+</header>
+
+<!-- ===== COFFEE ===== -->
+<section class="menu-section">
+<h2>COFFEE</h2>
+<div class="menu-items">
+
+<div class="menu-item">
+<img src="Spanish Latte.jpg.jpg">
+<h4>Spanish Latte</h4>
+<p>PKR 350</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="caramel latte.jpg.jpg">
+<h4>Caramel Latte</h4>
+<p>PKR 350</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="americano.jpg.jpg">
+<h4>Americano</h4>
+<p>PKR 400</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Macchiato.jpg">
+<h4>Macchiato</h4>
+<p>PKR 340</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Iced-Caramel Latte.jpg.jpg">
+<h4>Iced Latte</h4>
+<p>PKR 450</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="capp.jpg.jpg">
+<h4>Cappuccino</h4>
+<p>PKR 380</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+</div>
+</section>
+
+<!-- ===== FRAPPE ===== -->
+<section class="menu-section">
+<h2>FRAPPE</h2>
+<div class="menu-items">
+
+<div class="menu-item">
+<img src="oreo.jpg">
+<h4>Oreo Frappe</h4>
+<p>PKR 450</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="mocha.jpg">
+<h4>Mocha Frappe</h4>
+<p>PKR 450</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="chocolate-freppe.jpg.jpg">
+<h4>Chocolate Frappe</h4>
+<p>PKR 480</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="caramel-frappuccino.jpg">
+<h4>Caramel Frappe</h4>
+<p>PKR 470</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="vanilla.jpg">
+<h4>Vanilla Frappe</h4>
+<p>PKR 430</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Hazelnut-Frappe.avif">
+<h4>Hazelnut Frappe</h4>
+<p>PKR 500</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+</div>
+</section>
+
+<!-- ===== COLD DRINKS ===== -->
+<section class="menu-section">
+<h2>COLD DRINKS</h2>
+<div class="menu-items">
+
+<div class="menu-item">
+<img src="mangoit.jpg.jpg">
+<h4>Mango Iced Tea</h4>
+<p>PKR 360</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="peachit.jpg.jpg">
+<h4>Peach Iced Tea</h4>
+<p>PKR 360</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="kiwi.jpg.jpg">
+<h4>Kiwi Iced Tea</h4>
+<p>PKR 400</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Lemonade.jpeg">
+<h4>Lemonade</h4>
+<p>PKR 300</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="lime_mint_tea.avif">
+<h4>Mint Cooler</h4>
+<p>PKR 320</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="strawberry.jfif">
+<h4>Strawberry Soda</h4>
+<p>PKR 350</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+</div>
+</section>
+
+<!-- ===== DESSERTS ===== -->
+<section class="menu-section">
+<h2>DESSERTS</h2>
+<div class="menu-items">
+
+<div class="menu-item">
+<img src="butter.jpg.jpg">
+<h4>Butter Croissant</h4>
+<p>PKR 600</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="brownie.jpg.jpg">
+<h4>Chocolate Brownie</h4>
+<p>PKR 300</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="cheesecake.jpg.jpg">
+<h4>Cheesecake</h4>
+<p>PKR 400</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="bananabun.jpg.jpg">
+<h4>Banana Bread</h4>
+<p>PKR 540</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Chocolate-Tart.webp">
+<h4>Chocolate Tart</h4>
+<p>PKR 420</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+<div class="menu-item">
+<img src="Pistachio-Cake-.webp">
+<h4>Pistachio Cake</h4>
+<p>PKR 450</p>
+<a href="cart.html" class="btn">Add to Cart</a>
+</div>
+
+</div>
+</section>
+<!-- Contact Section -->
+<footer>
+          <center><section id="contact" class="container py-5">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" class="form-control mb-3" placeholder="Name">
+                <input type="email" class="form-control mb-3" placeholder="email">
+                <button class="btn btn-dark">Send</button>
+            </form>
+          
+          
+            <p>@2025, BrewHub</p>
+            <p>contact; 03675923480</p>
+            <P>BrewHub@gmail.com</P>
+          </section></center>
+          </footer>
+
+
+
+
+</body>
+</html>
